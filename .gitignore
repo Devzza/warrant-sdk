@@ -1,0 +1,5 @@
+node_modules/
+demo/key.json
+demo/tampered.json
+.warrant/
+.warrant.log

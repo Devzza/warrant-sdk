@@ -1,0 +1,11 @@
+{
+  "principal": "0x0276a0964686642c27fc6c958db6fbc7d6651ec25f9aaadab07dd54c9f5cc34479",
+  "agentKey": "0x111111111111111111111111111111111111111111111111111111111111111111",
+  "scope": "translate:en-es",
+  "ceiling": 500,
+  "unit": "usdc-cents",
+  "expiresAt": 1900000000000,
+  "nonce": "n-1",
+  "alg": "secp256k1",
+  "signature": "0xb8ee1063b2b8a62c4226587072a184ece4176235f8ba4c5525c32531edfebbc2527d32734c0bd5a6b35f37b26b91fe20995d8a5f378c0c7ee7f522fbb3255d2f"
+}

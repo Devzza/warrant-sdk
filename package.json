@@ -1,0 +1,21 @@
+{
+  "name": "warrant",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "A grant: authorisation a principal gives an agent - signed, bounded, expiring, revocable. Verified offline by a seller.",
+  "license": "AGPL-3.0-or-later",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "warrant": "./bin/warrant.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/warrant.test.mjs test/revocation.test.mjs"
+  },
+  "dependencies": {
+    "@noble/curves": "^2.4.0",
+    "@noble/hashes": "^2.4.0"
+  }
+}
