@@ -12,6 +12,23 @@ The trust is the principal's signature.
 grant = { principal, agentKey, scope, ceiling, unit, expiresAt, nonce, alg, signature? }
 ```
 
+## Quickstart
+
+```bash
+git clone https://github.com/Devzza/warrant-sdk && cd warrant-sdk
+npm install
+npm test                                      # 17/17
+npx warrant keygen                    > key.json
+npx warrant sign grant.json key.json  > signed.json
+npx warrant verify signed.json request.json    # VALID | NO MATCH
+```
+
+From code (Node ≥ 20):
+
+```js
+import { sign, verify, revoke } from 'warrant-sdk';   // npm install github:Devzza/warrant-sdk
+```
+
 ## Verbs
 
 ```js

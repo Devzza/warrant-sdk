@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": false,
   "type": "module",
+  "engines": { "node": ">=20" },
   "description": "A grant: authorisation a principal gives an agent - signed, bounded, expiring, revocable. Verified offline by a seller.",
   "license": "AGPL-3.0-or-later",
   "exports": {
